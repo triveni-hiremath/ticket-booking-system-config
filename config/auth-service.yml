@@ -1,0 +1,3 @@
+auth:
+  token-secret: q4Fh8sJZx9Mv6XoRw2PTUDNlVzBEYA3rkLGjyF+X7Ts=
+  token-expiration-ms: 3600000
